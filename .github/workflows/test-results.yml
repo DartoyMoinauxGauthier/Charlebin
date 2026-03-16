@@ -25,7 +25,7 @@ jobs:
 
     steps:
        - name: Download and Extract Artifacts
-         uses: dawidd6/action-download-artifact@5c98f0b039f36ef966fdb7dfa9779262785ecb05
+         uses: dawidd6/action-download-artifact@1f8785ff7a5130826f848e7f72725c85d241860f
          with:
           run_id: ${{ github.event.workflow_run.id }}
           path: artifacts
